@@ -485,11 +485,21 @@ _____DISCLAIMER */
 .featured-in--imgs {
   display: flex;
   gap: 6.4rem;
+  animation: scroll 50s infinite linear;
 }
 
 .featured-in--imgs img {
   flex: 0 0 5rem;
   filter: invert(0.9);
+}
+
+@keyframes scroll {
+  from {
+    translate: 0;
+  }
+  to {
+    translate: calc(-100% - 6.4rem);
+  }
 }
 
 /************************/
