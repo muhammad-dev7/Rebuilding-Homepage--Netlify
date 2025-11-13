@@ -300,6 +300,17 @@ _____DISCLAIMER */
   font-weight: 800;
   line-height: 1.3;
   pointer-events: none;
+  animation: disclaimer-fade 3s ease-in-out alternate infinite;
+}
+
+@keyframes disclaimer-fade {
+  0%,
+  100% {
+    filter: brightness(1);
+  }
+  50% {
+    filter: brightness(0.7);
+  }
 }
 
 .section--hero {
@@ -349,6 +360,104 @@ _____DISCLAIMER */
 .sec-hero-btn:hover,
 .sec-hero-btn:active {
   background-color: #283a40;
+}
+
+/******************
+/* illustrate animation
+*****************************/
+
+.ill-eye {
+  animation: squeeze 4s infinite;
+}
+
+@keyframes squeeze {
+  0%,
+  85%,
+  to {
+    clip-path: inset(0% 0% 0% 0%);
+    animation-timing-function: ease-in-out;
+  }
+
+  90% {
+    clip-path: inset(20% 0 20% 0);
+    animation-timing-function: ease-out;
+  }
+
+  95% {
+    clip-path: inset(35% 0% 35% 0%);
+    animation-timing-function: ease-in;
+  }
+}
+
+.cloud-1 {
+  animation: cloudfloat-1 5s infinite alternate;
+}
+
+@keyframes cloudfloat-1 {
+  0% {
+    translate: 0 0;
+  }
+
+  100% {
+    translate: 0 -2%;
+  }
+}
+
+.cloud-2 {
+  animation: cloudfloat-2 5s infinite alternate;
+}
+
+@keyframes cloudfloat-2 {
+  0% {
+    translate: 0 0;
+  }
+
+  100% {
+    translate: 0 -3%;
+  }
+}
+
+.plane {
+  animation: planejiggle 4s ease-in-out 0.1s infinite forwards;
+}
+
+@keyframes planejiggle {
+  0%,
+  100% {
+    transform: translate(2px);
+  }
+
+  50% {
+    transform: translate(6px, -2px);
+  }
+}
+
+.star-1 {
+  animation: starfade-1 4s ease-in-out 0.1s infinite alternate;
+}
+
+@keyframes starfade-1 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
+  }
+}
+
+.star-2 {
+  animation: starfade-2 3s ease-in-out 0.1s infinite alternate;
+}
+
+@keyframes starfade-2 {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.1;
+  }
 }
 
 /************************/
@@ -448,6 +557,29 @@ _____DISCLAIMER */
   width: 1.2rem;
   margin-left: 2px;
   will-change: transform, opacity;
+}
+
+.platform--z-link:hover::after {
+  animation: fly-out-in 0.4s ease;
+}
+
+@keyframes fly-out-in {
+  0% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
+  40% {
+    transform: translate(6px, -6px);
+    opacity: 0;
+  }
+  60% {
+    transform: translate(-6px, 6px);
+    opacity: 0;
+  }
+  100% {
+    transform: translate(0, 0);
+    opacity: 1;
+  }
 }
 
 /************************/
