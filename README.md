@@ -5,6 +5,12 @@
 
 ---
 
+##  🟢 Live Demo
+[Netlify Home Page](https://homepage-netlify.netlify.app)
+
+
+---
+
 ## 🧩 Overview
 This project focuses on rebuilding the **main landing page** of Netlify with attention to detail and clean structure.  
 It includes:
